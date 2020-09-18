@@ -7,6 +7,7 @@ IntegrationPlaybook.LogicApps.ErrorReport.exe
 The below is an example powershell script that would run the report for the previous 7 days:
 
 `
+
 $dateFormat = 'yyyy-MM-ddTHH:mm:ss.fff'
 
 $tenantId = 'TBC' 
@@ -23,6 +24,7 @@ $arguments = "$tenantId $subscriptionId $clientId $clientSecret $excelPath $star
 Write-Host $arguments 
 
 Start-Process -Wait -FilePath 'IntegrationPlaybook.LogicApps.ErrorReport.exe' -WorkingDirectory $workingDirectory -ArgumentList $arguments
+
 `
 
 
